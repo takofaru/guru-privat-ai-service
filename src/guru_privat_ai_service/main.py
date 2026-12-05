@@ -145,9 +145,12 @@ class SummaryRequest(BaseModel):
 
 
 class SummaryResponse(BaseModel):
-    """AI summary response with fallback status."""
+    """AI summary response with explicit source and provider attribution."""
 
     status: Literal["success", "fallback"]
+    source: Literal["ai", "fallback"]
+    provider: str | None = None
+    model: str | None = None
     summary_text: str
 
 
@@ -434,6 +437,7 @@ async def ai_summary(
     if req.sesi_hadir == 0 and req.total_pemasukan == 0:
         return SummaryResponse(
             status="fallback",
+            source="fallback",
             summary_text=(
                 f"Belum ada sesi les hadir atau pembayaran yang tercatat pada "
                 f"{periode_lbl} ({tutor_lbl})."
@@ -459,6 +463,9 @@ async def ai_summary(
             if content and content.strip():
                 return SummaryResponse(
                     status="success",
+                    source="ai",
+                    provider=cfg["provider"],
+                    model=cfg["model"],
                     summary_text=_strip_markdown(content),
                 )
         except Exception as exc:
@@ -469,4 +476,8 @@ async def ai_summary(
                 exc,
             )
 
-    return SummaryResponse(status="fallback", summary_text=fallback_text)
+    return SummaryResponse(
+        status="fallback",
+        source="fallback",
+        summary_text=fallback_text,
+    )
