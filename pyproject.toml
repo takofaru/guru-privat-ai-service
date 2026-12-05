@@ -1,0 +1,28 @@
+[project]
+name = "guru-privat-ai-service"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "takofaru", email = "78681226+takofaru@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "any-llm-sdk[gemini,openai]>=1.57.0",
+    "fastapi>=0.165.1",
+    "joblib>=1.6.0",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.9.1",
+    "uvicorn>=0.55.0",
+]
+
+[project.scripts]
+guru-privat-ai-service = "guru_privat_ai_service:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.vercel]
+entrypoint = "src.guru_privat_ai_service.main:app"
