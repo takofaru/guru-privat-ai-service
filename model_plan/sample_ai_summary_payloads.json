@@ -1,0 +1,35 @@
+{
+  "2026-09": {
+    "total_pemasukan": 31365000,
+    "estimasi_pemasukan": 31370000,
+    "pemasukan_bulan_lalu": null,
+    "sesi_hadir": 1480,
+    "murid_aktif": 152,
+    "top_kategori": "Calistung",
+    "tagihan_pending": 3,
+    "periode": "2026-09",
+    "filter_tutor": "Semua Tutor"
+  },
+  "2026-10": {
+    "total_pemasukan": 32615000,
+    "estimasi_pemasukan": 32300000,
+    "pemasukan_bulan_lalu": 31365000,
+    "sesi_hadir": 1519,
+    "murid_aktif": 152,
+    "top_kategori": "Calistung",
+    "tagihan_pending": 7,
+    "periode": "2026-10",
+    "filter_tutor": "Semua Tutor"
+  },
+  "2026-11": {
+    "total_pemasukan": 29295000,
+    "estimasi_pemasukan": 28000000,
+    "pemasukan_bulan_lalu": 32615000,
+    "sesi_hadir": 1315,
+    "murid_aktif": 152,
+    "top_kategori": "Calistung",
+    "tagihan_pending": 11,
+    "periode": "2026-11",
+    "filter_tutor": "Semua Tutor"
+  }
+}

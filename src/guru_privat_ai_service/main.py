@@ -21,6 +21,8 @@ ROOT_DIR = Path(__file__).resolve().parents[2]
 MODEL_CANDIDATE_PATHS = (
     ROOT_DIR / "model_tarif.pkl",
     ROOT_DIR / "model" / "model_tarif.pkl",
+    ROOT_DIR / "src" / "model_tarif.pkl",
+    ROOT_DIR / "src" / "model" / "model_tarif.pkl",
 )
 FEATURE_COLUMNS = ["jenis_les", "lokasi_les", "durasi_menit", "jarak_km"]
 DEFAULT_LLM_TIMEOUT_SECONDS = 15.0
