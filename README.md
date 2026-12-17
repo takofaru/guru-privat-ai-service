@@ -26,9 +26,9 @@ Pada proyek ini, tim AI Engineer membangun:
 
 ### Sumber Data, API, dan Library
 - **Dataset operasional tim Data Science** (sumber: [darkblue14/guru-privat-management-system (folder `data-science`)](https://github.com/darkblue14/guru-privat-management-system/tree/main/data-science), repositori privat tim; disalin dari `data/cleaned/` ke [`model_plan/Data/`](model_plan/Data/)):
-  - [`model_plan/Data/siswa.csv`](model_plan/Data/siswa.csv) (155 baris data siswa, pemisah `;`)
-  - [`model_plan/Data/tutor.csv`](model_plan/Data/tutor.csv) (8 data tutor beserta domisilinya, pemisah `;`)
-  - [`model_plan/Data/tarif.csv`](model_plan/Data/tarif.csv) (aturan resmi rentang tarif Guru Privat)
+  - [`model_plan/Data/siswa.csv`](model_plan/Data/siswa.csv) (155 baris data siswa)
+  - [`model_plan/Data/tutor.csv`](model_plan/Data/tutor.csv) (8 data tutor beserta domisilinya)
+  - [`model_plan/Data/tarif.csv`](model_plan/Data/tarif.csv) (Data tarif Guru Privat selama beroperasi)
 - **Dataset hasil olahan & augmentasi** (`model_plan/`):
   - [`model_plan/dataset_tarif_clean_155.csv`](model_plan/dataset_tarif_clean_155.csv): 155 baris data awal yang sudah dibersihkan dan ditambah kolom durasi & jarak.
   - [`model_plan/dataset_tarif_augmented.csv`](model_plan/dataset_tarif_augmented.csv): 605 baris data latih seimbang.
