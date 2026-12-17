@@ -1,0 +1,7 @@
+﻿tarif_id,jenis_les,lokasi_les,area,harga_min,harga_max,durasi_menit
+TR001,Calistung,Tempat,Tegalglagah,15000,15000,30-45
+TR002,Mapel,Tempat,Tegalglagah,15000,15000,45-90
+TR003,Calistung,Rumah,Tegalglagah,15000,15000,30-45
+TR004,Mapel,Rumah,Tegalglagah,20000,20000,45-90
+TR005,Calistung,Rumah,Luar,20000,25000,30-45
+TR006,Mapel,Rumah,Luar,25000,50000,45-90

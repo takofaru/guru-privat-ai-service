@@ -1,0 +1,156 @@
+﻿siswa_id,nama,nama_panggilan,alamat,jenis_les,lokasi_les,tutor_id,tarif,status,is_nama_lengkap,is_alamat_missing,desa,area
+S001,Keysa Sholeh,Keysa,"Jl. Merdeka, RW 002, Tegalglagah",Mapel,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S002,Farel Utami,Farel,"Jl. Ahmad Yani, RT 010, Kec. Bulakamba",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S003,Arsya Anggraini,Arsya,"Jl. Pemuda, RW 001, Tegalglagah, Kec. Bulakamba",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S004,Adrian Tri Mufidah,Adrian,"Jl. K. Saleh, RW 005, Tegalglagah",Calistung,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S005,Husna Kusuma,Husna,"Jl. Raya Tegalglagah, RT 003, RW 004, Kec. Bulakamba",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S006,Fahrie Saputra Prasetyo,Fahrie,"Jl. Merdeka, RW 005",Calistung,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S007,Agis Ramadan Maulana,Agis,Jl. Merdeka RW 004 Desa Tegalglagah,Calistung,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S008,Naila Nur Nugroho,Naila,"Jl. Merdeka, RT 008",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S009,Asila Setiawan,Asila,"Jl. Merdeka, RT 007, RW 002",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S010,Erno Kurnia Rahayu,Erno,"Jl. Ahmad Yani, RT 008",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S011,Nadif Hamzah,Nadif,"Jl. Merdeka, RW 002, Kec. Bulakamba",Calistung,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S012,Gibran Khusna,Gibran,"Jl. Pemuda, RT 009, RW 002, Tegalglagah",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S013,Danis Lestari,Danis,"Jl. Pemuda, RT 003, Tegalglagah",Calistung,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S014,Yusuf Ramadhan,Yusuf,"Jl. Raya Tegalglagah, RW 003, Tegalglagah, Kec. Bulakamba",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S015,Ibnu Hakim,Ibnu,"Jl. Raya Tegalglagah, RT 004, RW 002, Tegalglagah, Kec. Bulakamba",Mapel,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S016,Hafizah Utama Wardani,Hafizah,"Jl. Kyai Saleh, RT 002, RW 001, Tegalglagah, Kec. Bulakamba",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S017,Afifah Saputra,Afifah,"Jl. Raya Tegalglagah RT 009 RW 001, Kec. Bulakamba",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S018,Rama Firmansyah,Rama,"Jl. Merdeka, Tegalglagah, Kec. Bulakamba",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S019,Muh. Habel Bachtiar,Habel,"Jl. Kyai Saleh, RT 005, Kec. Bulakamba",Mapel,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S020,Azrina Rizki Budiman,Azrina,Jl. Ahmad Yani RT 004,Mapel,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S021,Alfahrezi Wibowo,Alfahrezi,"Jl. Raya Tegalglagah Desa Tegalglagah, Kec. Bulakamba",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S022,Kia Gunawan,Kia,"Jl. Raya Tegalglagah, RT 009, RW 001, Desa Tegalglagah",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S023,Nisa Al Prasetyo,Nisa,Jl. Kyai Saleh RW 004,Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S024,Seryl Cahyo Ghazali,Seryl,Jl. Ahmad Yani RT 001 Desa Tegalglagah,Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S025,Epan Ghazali,Epan,"Jl. Ahmad Yani RT 004 RW 002 Tegalglagah, Kec. Bulakamba",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S026,M. Keanu Prabowo,Keanu,Jl. Kyai Saleh RT 003 RW 003 Desa Tegalglagah,Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S027,Bastian Hasanah,Bastian,"Jl. Ahmad Yani, RT 001, RW 002",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S028,Naura Setiawan,Naura,"Jl. Ahmad Yani, RW 004, Tegalglagah, Kec. Bulakamba",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S029,Nesha Sari,Nesha,"Jl. Kyai Saleh, RT 006, Desa Tegalglagah, Kec. Bulakamba",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S030,Fahri Rohman,Fahri,"Jl. Raya Tegalglagah RT 004 RW 003, Kec. Bulakamba",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S031,Kinar Nugroho Nurdiana,Kinar,Jl. Raya Tegalglagah RT 004 RW 002 Desa Tegalglagah,Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S032,Moli Saputri,Moli,"Jl. Kyai Saleh, RT 007, Kec. Bulakamba",Calistung,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S033,Azril Ramadhan,Azril,Jl. Merdeka RT 009 RW 003 Tegalglagah,Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S034,Diva Nugroho,Diva,Jl. Merdeka RT 008 RW 004 Desa Tegalglagah,Calistung,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S035,Alfa,Alfa,Alamat Belum Diisi,Mapel,Rumah,T001,20000,Aktif,False,True,Tegalglagah,Tegalglagah
+S036,Nadhif Hasanah,Nadhif,"Jl. Ahmad Yani, RT 008, RW 005, Tegalglagah, Kec. Bulakamba",Calistung,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S037,Mohammad Danish Setiawan,Danish,"Jl. Pemuda RT 008 Tegalglagah, Kec. Bulakamba",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S038,Athala Putri Kusuma,Athala,"Jl. Kyai Saleh, RT 010, RW 005",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S039,Aura Lestari,Aura,"Jl. Ahmad Yani RT 010 Desa Tegalglagah, Kec. Bulakamba",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S040,Shahia Cahyo Putra,Shahia,"Jl. Kyai Saleh RT 003 RW 004 Tegalglagah, Kec. Bulakamba",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S041,Eca Budiman,Eca,"Jl. Merdeka, RT 006",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S042,Singgang Nurdiana,Singgang,"Jl. K. Saleh, RW 004, Kec. Bulakamba",Mapel,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S043,Fira Sandy Wibowo,Fira,"Jl. Pemuda, RT 009, RW 002, Tegalglagah, Kec. Bulakamba",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S044,Ahtar Setia Putri,Ahtar,Jl. Merdeka RT 009,Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S045,Ega Putri Asyhari,Ega,"Jl. Kyai Saleh, Tegalglagah",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S046,Nayef Yusuf,Nayef,"Jl. Ahmad Yani, RT 006, RW 004",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S047,Abel Putri Rahayu,Abel,"Jl. Raya Tegalglagah, RT 006",Calistung,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S048,Ara Budiman,Ara,"Jl. Pemuda RT 008 RW 005 Tegalglagah, Kec. Bulakamba",Mapel,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S049,Aam Khusna,Aam,Alamat Belum Diisi,Mapel,Tempat,T001,15000,Aktif,True,True,Tegalglagah,Tegalglagah
+S050,Naira Ramadhan,Naira,"Jl. Pemuda, RT 001, Kec. Bulakamba",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S051,Aufa Hidayat Arifin,Aufa,"Jl. Raya Tegalglagah, RT 005, RW 004, Tegalglagah, Kec. Bulakamba",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S052,Syahdan Hidayat,Syahdan,"Jl. Kyai Saleh, RW 004, Tegalglagah",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S053,Naynuff Wijaya,Naynuff,"Jl. Pemuda, RT 010",Calistung,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S054,Nurul Citra Susanto,Citra,"Jl. Kyai Saleh RW 005, Kec. Bulakamba (depan masjid)",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S055,Rizal Saputra Ghazali,Rizal,"Jl. Kyai Saleh, RW 004, Tegalglagah, Kec. Bulakamba",Calistung,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S056,Yesa Hidayat Maulana,Yesa,"Jl. Ahmad Yani, RT 004, RW 002, Tegalglagah",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S057,Ardan,Ardan,Tegalglagah,Mapel,Rumah,T001,20000,Aktif,False,False,Tegalglagah,Tegalglagah
+S058,Mohammad Kiran Rahayu,Kiran,"Jl. Ahmad Yani, RW 004, Kec. Bulakamba",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S059,Mikha Sulistyo,Mikha,Jl. Kyai Saleh RT 009 RW 002 Tegalglagah,Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S060,Hafiz Kusuma,Hafiz,Jl. Raya Tegalglagah RT 002 RW 003 Desa Tegalglagah,Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S061,Azzam Nugroho,Azzam,"Jl. Ahmad Yani, RT 008, RW 001",Mapel,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S062,Alifia Pratama Putri,Alifia,"Jl. Ahmad Yani, RT 003, RW 005, Kec. Bulakamba",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S063,Azka Khusna,Azka,Jl. Merdeka RW 005,Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S064,Alesya Fauzi,Alesya,"Jl. Ahmad Yani RT 005 RW 002 Tegalglagah, Kec. Bulakamba",Mapel,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S065,Nadira Budiman Ghazali,Nadira,Jl. Ahmad Yani RT 006,Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S066,Alif Setiawan,Alif,"Jl. Raya Tegalglagah, RT 006, Tegalglagah, Kec. Bulakamba",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S067,Zahra Eka Saputra,Zahra,"Jl. Ahmad Yani, RW 002",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S068,Tahfidz Wibowo,Tahfidz,Jl. Ahmad Yani RT 005 RW 005,Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S069,Keiran Anggraini,Keiran,"Jl. K. Saleh, RT 001, RW 005, Tegalglagah",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S070,Arfa Zakaria,Arfa,Jl. Ahmad Yani RT 006 Tegalglagah,Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S071,Elsa Wibowo,Elsa,Jl. Kyai Saleh,Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S072,Nurul Mirza Prabowo,Mirza,"Jl. Merdeka, RT 005",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S073,Sheila Setiawan,Sheila,"Jl. Merdeka, RT 003, RW 004, Desa Tegalglagah, Kec. Bulakamba",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S074,Hasna Saputri,Hasna,Jl. A.yani RT 008 RW 004,Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S075,Alula Hidayat,Alula,"Jl. Merdeka, RT 005, RW 005, Desa Tegalglagah",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S076,Dera Saputra Wibowo,Dera,"Jl. Ahmad Yani, RT 005",Mapel,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S077,Zidan Wardani,Zidan,Jl. Raya Tegalglagah RT 002 Tegalglagah,Mapel,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S078,Ersya Zakaria,Ersya,Jl. K. Saleh RW 005 Tegalglagah,Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S079,Cantik Putri Ghazali,Cantik,Tegalglagah,Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S080,Amira Bachtiar,Amira,"Jl. Pemuda, RT 001, RW 002, Desa Tegalglagah",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S081,Darel Saputri,Darel,"Jl. A.yani, RT 002, RW 004, Kec. Bulakamba",Mapel,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S082,Shaka Saputra,Shaka,"Jl. Ahmad Yani, RW 004, Kec. Bulakamba",Mapel,Tempat,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S083,Arhan Pratama Saputri,Arhan,"Jl. Pemuda, RW 005, Kec. Bulakamba",Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S084,Resti Mansur,Resti,"Jl. Pemuda, RT 002, RW 003",Mapel,Rumah,T001,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S085,Alip Husein,Alip,Jl. A.yani,Calistung,Rumah,T001,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S086,Rafi Saputri,Rafi,"Jl. Kyai Saleh, RT 009, RW 005, Desa Tegalglagah",Calistung,Rumah,T002,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S087,Bagas Saputra,Bagas,"Jl. Raya Tegalglagah, Kec. Bulakamba",Mapel,Rumah,T002,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S088,Aulia Firmansyah,Aulia,"Jl. A.yani, RT 005, Tegalglagah, Kec. Bulakamba",Calistung,Tempat,T002,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S089,Dian Prayoga Lestari,Dian,"Jl. Pemuda, RW 001",Calistung,Tempat,T002,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S090,Faiz Jaya Rohman,Faiz,"Jl. Ahmad Yani, RT 003, RW 003",Calistung,Tempat,T002,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S091,Wulan Anggraini,Wulan,Jl. A.yani RT 003 RW 005 Tegalglagah,Mapel,Rumah,T002,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S092,Maya Faiqoh,Maya,Jl. Ahmad Yani RT 008 RW 004 Desa Tegalglagah,Calistung,Rumah,T002,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S093,Aldi Kusuma,Aldi,"Jl. Ahmad Yani, RT 009, RW 005, Tegalglagah, Kec. Bulakamba",Mapel,Rumah,T002,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S094,Rio Saputri Rohman,Rio,"Jl. Pemuda, RW 005, Tegalglagah, Kec. Bulakamba",Mapel,Rumah,T002,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S095,Vika Rohman,Vika,"Jl. Ahmad Yani, Tegalglagah, Kec. Bulakamba",Calistung,Rumah,T002,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S096,Farhan Saputri Anggraini,Farhan,Jl. Ahmad Yani RT 002 RW 001,Mapel,Rumah,T003,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S097,Fikri Sandy Gunawan,Fikri,"Jl. Merdeka, Tegalglagah, Kec. Bulakamba",Mapel,Rumah,T003,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S098,Muh. Dimas Ibrahim,Dimas,Jl. Raya Tegalglagah RT 009 RW 003 Tegalglagah,Mapel,Rumah,T003,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S099,Reza Setia Mansur,Reza,Tegalglagah,Mapel,Rumah,T003,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S100,Galih Santoso Nugroho,Galih,"Jl. Merdeka, RT 009, RW 004",Calistung,Rumah,T003,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S101,Nita Nugroho Wardani,Nita,"Jl. Ahmad Yani Tegalglagah, Kec. Bulakamba",Mapel,Rumah,T003,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S102,Lusi Jaya Firmansyah,Lusi,"Jl. A.yani, Kec. Bulakamba",Mapel,Rumah,T003,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S103,Muhammad Irfan Putra,Irfan,"Jl. Kyai Saleh, RT 003, RW 003, Tegalglagah",Calistung,Tempat,T003,15000,Aktif,True,False,Tegalglagah,Tegalglagah
+S104,Hendra Muhammad Budiman,Hendra,"Jl. Pemuda, RT 009",Mapel,Rumah,T003,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S105,Yani Rohman,Yani,"Jl. Raya Tegalglagah, RT 004, Tegalglagah, Kec. Bulakamba",Mapel,Rumah,T003,20000,Aktif,True,False,Tegalglagah,Tegalglagah
+S106,Fauzan Santoso Hidayat,Fauzan,Jl. Kenangan RT 008 RW 005,Mapel,Rumah,T004,50000,Aktif,True,False,Slatri,Luar
+S107,Lukman Kurnia Santoso,Lukman,Slatri,Mapel,Tempat,T004,30000,Aktif,True,False,Slatri,Luar
+S108,Mohammad Raihan Saputri,Raihan,"Jl. Kenangan, Desa Slatri",Calistung,Rumah,T004,20000,Aktif,True,False,Slatri,Luar
+S109,Novi Budiman,Novi,"Jl. Kenangan, RW 002, Slatri",Calistung,Tempat,T004,20000,Aktif,True,False,Slatri,Luar
+S110,Siti Anggi Mufidah,Anggi,"Jl. Kenangan, Slatri",Mapel,Tempat,T004,30000,Aktif,True,False,Slatri,Luar
+S111,Cindy Cahyo Ramadhan,Cindy,Jl. Kenangan,Mapel,Rumah,T004,50000,Aktif,True,False,Slatri,Luar
+S112,Rina Sandy Hakim,Rina,Jl. Kenangan RT 008 RW 002 Slatri,Calistung,Rumah,T004,20000,Aktif,True,False,Slatri,Luar
+S113,Nurul Saputri,Nurul,"Jl. Kenangan, Slatri",Calistung,Rumah,T004,25000,Aktif,True,False,Slatri,Luar
+S114,Dafa Tri Santoso,Dafa,Jl. Kenangan RW 004 Desa Slatri,Mapel,Rumah,T004,40000,Aktif,True,False,Slatri,Luar
+S115,Zaky Asyhari,Zaky,Jl. Kenangan RW 003 Slatri,Mapel,Tempat,T004,30000,Aktif,True,False,Slatri,Luar
+S116,Hafidz Hasanah,Hafidz,"Jl. Petunjungan, RT 008, RW 006, Petunjungan",Calistung,Tempat,T005,25000,Aktif,True,False,Petunjungan,Luar
+S117,Aziz Ghazali,Aziz,Jl. Petunjungan,Mapel,Rumah,T005,25000,Aktif,True,False,Petunjungan,Luar
+S118,Muhammad Rofiq Ghazali,Rofiq,"Jl. Petunjungan, RT 012, Petunjungan",Calistung,Tempat,T005,25000,Aktif,True,False,Petunjungan,Luar
+S119,Siti Khusna Ramadhan,Khusna,Jl. Raya Petunjungan RT 007 RW 005 Petunjungan,Mapel,Tempat,T005,25000,Aktif,True,False,Petunjungan,Luar
+S120,Nurul Mufidah Prabowo,Mufidah,"Jl. Petunjungan, RT 002, Desa Petunjungan",Calistung,Tempat,T005,25000,Aktif,True,False,Petunjungan,Luar
+S121,Faiqoh Hidayat Maulana,Faiqoh,Jl. Petunjungan RT 012 Desa Petunjungan,Calistung,Rumah,T005,20000,Aktif,True,False,Petunjungan,Luar
+S122,Nurdiana Mansur,Nurdiana,"Jl. Petunjungan, Desa Petunjungan",Mapel,Rumah,T005,40000,Aktif,True,False,Petunjungan,Luar
+S123,Wardani Cahyo Anggraini,Wardani,"Jl. Raya Petunjungan, Petunjungan",Mapel,Tempat,T005,25000,Aktif,True,False,Petunjungan,Luar
+S124,Zaidan Eka Nugroho,Zaidan,Jl. Petunjungan,Calistung,Rumah,T005,25000,Aktif,True,False,Petunjungan,Luar
+S125,Fabian Santoso,Fabian,Jl. Petunjungan,Calistung,Tempat,T005,25000,Aktif,True,False,Petunjungan,Luar
+S126,Budi Hakim,Budi,Sitanggal,Mapel,Rumah,T006,50000,Aktif,True,False,Sitanggal,Luar
+S127,Eko Prasetyo,Eko,"Jl. Sitanggal, RT 006, RW 006",Calistung,Rumah,T006,25000,Aktif,True,False,Sitanggal,Luar
+S128,Joko Saputri,Joko,"Jl. Sitanggal, RT 009, RW 006, Desa Sitanggal",Mapel,Tempat,T006,30000,Aktif,True,False,Sitanggal,Luar
+S129,Heri Anggraini,Heri,"Jl. Raya Sitanggal, RT 007",Calistung,Tempat,T006,20000,Aktif,True,False,Sitanggal,Luar
+S130,Zulfa Setiawan,Zulfa,Jl. Raya Sitanggal RW 006 Sitanggal,Mapel,Rumah,T006,30000,Aktif,True,False,Sitanggal,Luar
+S131,Nihayah Wijaya,Nihayah,"Jl. Sitanggal, RT 002, Desa Sitanggal",Mapel,Rumah,T006,40000,Aktif,True,False,Sitanggal,Luar
+S132,Ririn Ismail,Ririn,Jl. Sitanggal RT 011,Calistung,Rumah,T006,20000,Aktif,True,False,Sitanggal,Luar
+S133,Desi Sholeh,Desi,"Jl. Raya Sitanggal, RT 010, Sitanggal",Calistung,Rumah,T006,20000,Aktif,True,False,Sitanggal,Luar
+S134,Slamet Hidayat,Slamet,"Jl. Raya Sitanggal, RT 006, Sitanggal",Mapel,Rumah,T006,25000,Aktif,True,False,Sitanggal,Luar
+S135,Rohman Saputra Putra,Rohman,"Jl. Sitanggal, RW 006, Desa Sitanggal",Calistung,Rumah,T006,25000,Aktif,True,False,Sitanggal,Luar
+S136,Firmansyah Dwi Prasetyo,Firmansyah,Jl. Jagalempeni RT 006 RW 004 Desa Jagalempeni,Calistung,Rumah,T007,20000,Aktif,True,False,Jagalempeni,Luar
+S137,Kevin Al Sari,Kevin,"Jl. Raya Jagalempeni, RT 003",Mapel,Rumah,T007,25000,Aktif,True,False,Jagalempeni,Luar
+S138,Siti Aldo Ghazali,Aldo,"Jl. Jagalempeni, RT 011, Jagalempeni",Mapel,Rumah,T007,50000,Aktif,True,False,Jagalempeni,Luar
+S139,Aulia Saputri Hamzah,Aulia,"Jl. Jagalempeni, RT 001, Desa Jagalempeni",Calistung,Tempat,T007,25000,Aktif,True,False,Jagalempeni,Luar
+S140,Dian Surya Ramadhan,Dian,Jl. Jagalempeni RT 003 RW 002,Calistung,Rumah,T007,20000,Aktif,True,False,Jagalempeni,Luar
+S141,Fitri Kurnia Ibrahim,Fitri,"Jl. Raya Jagalempeni, RW 004, Desa Jagalempeni",Mapel,Tempat,T007,50000,Aktif,True,False,Jagalempeni,Luar
+S142,Wulan Al Fauzi,Wulan,"Jl. Raya Jagalempeni, RW 005, Jagalempeni",Calistung,Rumah,T007,25000,Aktif,True,False,Jagalempeni,Luar
+S143,Galih Saputri Setiawan,Galih,"Jl. Jagalempeni, RT 005, RW 006",Calistung,Rumah,T007,20000,Aktif,True,False,Jagalempeni,Luar
+S144,Muhammad Reza Santoso,Reza,Jl. Jagalempeni RT 004 RW 006 Jagalempeni,Mapel,Tempat,T007,25000,Aktif,True,False,Jagalempeni,Luar
+S145,Bagas Eka Susanto,Bagas,Jl. Raya Jagalempeni RT 003,Calistung,Rumah,T007,25000,Aktif,True,False,Jagalempeni,Luar
+S146,Raihan Prabowo,Raihan,"Jl. Karangsari, RT 002, Karangsari",Mapel,Rumah,T008,25000,Aktif,True,False,Karangsari,Luar
+S147,Yudi Maulana,Yudi,"Jl. Raya Karangsari, RT 012, Karangsari",Calistung,Rumah,T008,25000,Aktif,True,False,Karangsari,Luar
+S148,Zaky Anggraini,Zaky,"Jl. Karangsari, Desa Karangsari",Mapel,Rumah,T008,50000,Aktif,True,False,Karangsari,Luar
+S149,Nita Sholeh,Nita,"Jl. Karangsari, RW 003",Calistung,Rumah,T008,25000,Aktif,True,False,Karangsari,Luar
+S150,Lukman Rahayu,Lukman,Jl. Karangsari RW 005 Karangsari,Mapel,Tempat,T008,30000,Aktif,True,False,Karangsari,Luar
+S151,Fauzan Arifin,Fauzan,Jl. Karangsari RW 004 Karangsari,Mapel,Tempat,T008,30000,Aktif,True,False,Karangsari,Luar
+S152,Fikri Setiawan,Fikri,"Jl. Karangsari, RW 001",Mapel,Rumah,T008,30000,Aktif,True,False,Karangsari,Luar
+S153,M. Dimas Nurdiana,Dimas,"Jl. Karangsari, Karangsari",Calistung,Rumah,T008,20000,Aktif,True,False,Karangsari,Luar
+S154,Lusi Pratama Putra,Lusi,Jl. Karangsari RT 008,Mapel,Rumah,T008,30000,Aktif,True,False,Karangsari,Luar
+S155,Yani Utama Tamam,Yani,"Jl. Karangsari, RW 002, Desa Karangsari",Calistung,Rumah,T008,20000,Aktif,True,False,Karangsari,Luar
