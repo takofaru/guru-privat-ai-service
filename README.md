@@ -108,16 +108,96 @@ Jika nanti log transaksi nyata (lengkap dengan durasi dan jarak) sudah terkumpul
 
 ---
 
-## 6. Layanan REST API & Integrasi Full-Stack
+## 6. Layanan REST API & Kontrak API
 
-Server FastAPI di [`src/guru_privat_ai_service/main.py`](src/guru_privat_ai_service/main.py) melayani request dari backend Full-Stack dengan proteksi header `X-API-Key` (`AI_API_SECRET`):
+Server FastAPI di [`src/guru_privat_ai_service/main.py`](src/guru_privat_ai_service/main.py) melayani request dari backend Full-Stack dengan proteksi header `X-API-Key` (`AI_API_SECRET`). Dokumentasi interaktif tersedia di `/docs` (Swagger UI), `/redoc`, dan `/openapi.json`. Contoh payload uji tersedia di [`model_plan/sample_ai_summary_payloads.json`](model_plan/sample_ai_summary_payloads.json).
 
-- `GET /` & `GET /health`: Health check publik (`{"status": "awake", "model_loaded": true, "auth_enabled": true}`).
-- `POST /predict-fee`: Prediksi tarif les + validasi kombinasi input (`@model_validator` -> HTTP 422), mengembalikan `recommended_fee`, `range_min`, `range_max`, `paket_8x`, `paket_12x`, dan `explanation`.
-- `POST /ai-summary`: Ringkasan keuangan AI 2-3 kalimat teks polos tanpa markdown, dengan batas waktu (*timeout* default 15 detik), fallback antar-provider, dan teks cadangan bahasa Indonesia jika API LLM gagal atau mencapai batas kuota.
-- `GET /docs` & `GET /openapi.json`: Dokumentasi interaktif Swagger UI dan skema OpenAPI.
+### Ringkasan Endpoint & Kode Error
 
-Detail kontrak API dan panduan integrasi ada di [`documents/plan.md`](documents/plan.md) dan [`documents/system.md`](documents/system.md). Contoh payload uji ada di [`model_plan/sample_ai_summary_payloads.json`](model_plan/sample_ai_summary_payloads.json).
+| Endpoint | Auth | Fungsi |
+| --- | --- | --- |
+| `GET /`, `GET /health` | Publik | Health check ringan status server & model |
+| `POST /predict-fee` | `X-API-Key` | Prediksi tarif les + validasi kombinasi input |
+| `POST /ai-summary` | `X-API-Key` | Ringkasan keuangan AI 2-3 kalimat + fallback |
+
+| HTTP Status | Keterangan |
+| --- | --- |
+| `200 OK` | Request berhasil diproses |
+| `401 Unauthorized` | Header `X-API-Key` tidak disertakan |
+| `403 Forbidden` | Nilai `X-API-Key` tidak cocok dengan `AI_API_SECRET` |
+| `422 Unprocessable Entity` | Input tidak valid atau melanggar aturan kombinasi (`Calistung` hanya 30/45 menit; `Mapel` hanya 45/60/90 menit; `Tempat` wajib `jarak_km = 0.0`; `Rumah` wajib `jarak_km > 0.0`) |
+| `500 Internal Server Error` | `AI_API_SECRET` belum dikonfigurasi atau gagal memuat `model_tarif.pkl` |
+| `503 Service Unavailable` | File `model_tarif.pkl` tidak ditemukan |
+
+### 1) `GET /health`
+Response (`200 OK`):
+```json
+{
+  "status": "awake",
+  "model_loaded": true,
+  "auth_enabled": true
+}
+```
+
+### 2) `POST /predict-fee`
+Header wajib: `X-API-Key: <AI_API_SECRET>`
+
+Request:
+```json
+{
+  "jenis_les": "Mapel",
+  "lokasi_les": "Rumah",
+  "durasi_menit": 60,
+  "jarak_km": 5.5
+}
+```
+
+Response (`200 OK`):
+```json
+{
+  "status": "success",
+  "recommended_fee": 30000,
+  "range_min": 25000,
+  "range_max": 35000,
+  "paket_8x": 240000,
+  "paket_12x": 360000,
+  "currency": "IDR",
+  "explanation": "Saran tarif Mapel privat ke rumah untuk durasi 60 menit dengan perjalanan sedang (10-20 menit naik motor)."
+}
+```
+
+### 3) `POST /ai-summary`
+Header wajib: `X-API-Key: <AI_API_SECRET>`
+
+Field wajib: `total_pemasukan` (`>= 0`), `sesi_hadir` (`>= 0`).  
+Field opsional: `murid_aktif` (default `0`), `top_kategori`, `tagihan_pending` (default `0`), `estimasi_pemasukan`, `pemasukan_bulan_lalu`, `periode` (`YYYY-MM`), `filter_tutor`, `fallback_text`.
+
+Request:
+```json
+{
+  "total_pemasukan": 32615000,
+  "sesi_hadir": 1519,
+  "murid_aktif": 152,
+  "top_kategori": "Calistung",
+  "tagihan_pending": 7,
+  "estimasi_pemasukan": 32300000,
+  "pemasukan_bulan_lalu": 31365000,
+  "periode": "2026-10",
+  "filter_tutor": "Semua Tutor"
+}
+```
+
+Response (`200 OK` dari AI):
+```json
+{
+  "status": "success",
+  "source": "ai",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "summary_text": "Halo Mbak Nella, pada Oktober 2026 (Semua Tutor) tercatat 1.519 sesi les dengan pemasukan Rp 32.615.000, naik sekitar 4,0% dari bulan sebelumnya. Program Calistung paling banyak diikuti, dan ada 7 catatan pembayaran yang perlu dicek kembali."
+}
+```
+*(Jika API LLM gagal atau timeout setelah 15 detik, endpoint tetap mengembalikan `200 OK` dengan `status: "fallback"`, `source: "fallback"`, `provider: null`, `model: null`, dan `summary_text` deterministik berbahasa Indonesia.)*
 
 ---
 
