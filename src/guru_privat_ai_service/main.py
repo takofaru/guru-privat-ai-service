@@ -17,8 +17,11 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator, model_valida
 
 logger = logging.getLogger(__name__)
 
-ROOT_DIR = Path(__file__).resolve().parents[2]
+PACKAGE_DIR = Path(__file__).resolve().parent
+ROOT_DIR = PACKAGE_DIR.parent.parent
 MODEL_CANDIDATE_PATHS = (
+    PACKAGE_DIR / "model" / "model_tarif.pkl",
+    PACKAGE_DIR / "model_tarif.pkl",
     ROOT_DIR / "model_tarif.pkl",
     ROOT_DIR / "model" / "model_tarif.pkl",
     ROOT_DIR / "src" / "model_tarif.pkl",
