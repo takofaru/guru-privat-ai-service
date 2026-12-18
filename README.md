@@ -1,8 +1,8 @@
 # Guru Privat AI Service
 
 **Proyek:** Digitalisasi Administrasi & Monitoring Keuangan UMKM Guru Privat (Tim A26-CS295 - Capstone Asah 2026)  
-**PIC Peran A (Data Enrichment & Machine Learning):** Boy Ishwara Aditama  
-**Partner AE (Peran B - GenAI & FastAPI Serving):** Adelio Rais Fikri  
+**Tim AI Engineer:** Boy Ishwara Aditama & Adelio Rais Fikri  
+**Notebook Eksperimen & Evaluasi (Google Colab):** [Peran_A_ML_Tarif_Pipeline.ipynb](https://colab.research.google.com/drive/1r1U_hV1nAzABOYbb9RokbnQdYuLDih_i?usp=sharing)  
 
 Layanan REST API berbasis **FastAPI** untuk UMKM Guru Privat dengan dua fitur utama:
 1. **Estimasi Tarif Les Privat (`POST /predict-fee`):** Model Machine Learning (*Random Forest Regressor*) untuk memberi saran tarif les yang seragam bagi seluruh 8 tutor.
@@ -80,7 +80,7 @@ Alasan pemilihan 4 fitur ini:
 
 ## 4. Perbandingan Model, Evaluasi & Hasil Uji
 
-Preprocessing dimasukkan ke dalam `Pipeline` (`ColumnTransformer`: `OneHotEncoder(handle_unknown='ignore')` untuk fitur kategori + `StandardScaler()` untuk fitur angka; scaling dipakai agar perbandingan dengan `LinearRegression` tetap adil). Data dibagi **80% latih / 20% uji (`random_state=42`)**, dan hasil prediksi dibulatkan ke kelipatan Rp 5.000 dalam rentang Rp 15.000 - Rp 50.000.
+Preprocessing dimasukkan ke dalam `Pipeline` (`ColumnTransformer`: `OneHotEncoder(handle_unknown='ignore')` untuk fitur kategori + `StandardScaler()` untuk fitur angka; scaling dipakai agar perbandingan dengan `LinearRegression` tetap adil). Data dibagi **80% latih / 20% uji secara terstratifikasi (`stratify=y`, `random_state=42`)**, dan hasil prediksi dibulatkan ke kelipatan Rp 5.000 dalam rentang Rp 15.000 - Rp 50.000. Detail visualisasi distribusi, heatmap, dan confusion matrix tersedia di [Notebook Pipeline ML (Google Colab)](https://colab.research.google.com/drive/1r1U_hV1nAzABOYbb9RokbnQdYuLDih_i?usp=sharing).
 
 | Dataset | Model | MAE | RMSE | R² | Exact Match (%) | Tolerance ±Rp 5.000 (%) | 5-Fold CV MAE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -210,6 +210,7 @@ Response (`200 OK` dari AI):
 - [`model_plan/prepare_dataset.py`](model_plan/prepare_dataset.py): Skrip cleaning, penambahan fitur, dan augmentasi (155 -> 605 baris).
 - [`model_plan/dataset_tarif_clean_155.csv`](model_plan/dataset_tarif_clean_155.csv) & [`model_plan/dataset_tarif_augmented.csv`](model_plan/dataset_tarif_augmented.csv): Dataset latih siap pakai.
 - [`model_plan/train_model.py`](model_plan/train_model.py): Skrip training, evaluasi, sanity check, dan ekspor `model_tarif.pkl`.
+- [Notebook Pipeline ML (Google Colab)](https://colab.research.google.com/drive/1r1U_hV1nAzABOYbb9RokbnQdYuLDih_i?usp=sharing): Notebook eksperimen lengkap dari data mentah sampai evaluasi beserta 5 grafik dan heatmap.
 
 ### Menjalankan Server API Secara Lokal
 Prasyarat: Python `>= 3.12` dan [`uv`](https://docs.astral.sh/uv/).

@@ -11,6 +11,7 @@ from sklearn.metrics import mean_absolute_error, r2_score, root_mean_squared_err
 from sklearn.model_selection import cross_val_score, train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from sklearn.tree import DecisionTreeRegressor
 
 BASE_DIR = Path(__file__).resolve().parent
 FEATURES = ['jenis_les', 'lokasi_les', 'durasi_menit', 'jarak_km']
@@ -27,7 +28,7 @@ def eval_dataset(csv_path: Path, label: str):
 
     X = df[FEATURES]
     y = df['tarif']
-    X_tr, X_te, y_tr, y_te = train_test_split(X, y, test_size=0.2, random_state=42)
+    X_tr, X_te, y_tr, y_te = train_test_split(X, y, test_size=0.2, random_state=42, stratify=y)
 
     prep = ColumnTransformer([
         ('cat', OneHotEncoder(handle_unknown='ignore'), ['jenis_les', 'lokasi_les']),
@@ -36,12 +37,13 @@ def eval_dataset(csv_path: Path, label: str):
 
     models = {
         'LinearRegression': Pipeline([('p', prep), ('m', LinearRegression())]),
+        'DecisionTree_d8': Pipeline([('p', prep), ('m', DecisionTreeRegressor(max_depth=8, random_state=42))]),
         'RandomForest_d5': Pipeline([('p', prep), ('m', RandomForestRegressor(n_estimators=50, max_depth=5, random_state=42))]),
         'RandomForest_d10': Pipeline([('p', prep), ('m', RandomForestRegressor(n_estimators=100, max_depth=10, random_state=42))]),
     }
 
     print(f'=== EVALUASI {label} (n={len(df)}) ===')
-    best_name, best_pipe, best_metrics = None, None, None
+    results = {}
     for name, pipe in models.items():
         pipe.fit(X_tr, y_tr)
         preds = pipe.predict(X_te)
@@ -52,11 +54,12 @@ def eval_dataset(csv_path: Path, label: str):
         exact_acc = float(np.mean(preds_rnd == y_te.values) * 100)
         tol_acc = float(np.mean(np.abs(preds_rnd - y_te.values) <= 5000) * 100)
         print(f'  {name:17s} | MAE: Rp {mae:5,.0f} | RMSE: Rp {rmse:5,.0f} | R2: {r2:.3f} | Exact: {exact_acc:5.1f}% | Tol(+-5k): {tol_acc:5.1f}%')
-        if best_metrics is None or mae < best_metrics['mae']:
-            best_name, best_pipe = name, pipe
-            best_metrics = {'mae': mae, 'rmse': rmse, 'r2': r2, 'exact': exact_acc, 'tol': tol_acc}
+        results[name] = (pipe, {'mae': mae, 'rmse': rmse, 'r2': r2, 'exact': exact_acc, 'tol': tol_acc})
 
-    return best_name, best_pipe, best_metrics, X, y
+    # Pilih RandomForest_d10: lebih tahan noise dibanding single DecisionTree saat data transaksi nyata masuk
+    selected_name = 'RandomForest_d10'
+    selected_pipe, selected_metrics = results[selected_name]
+    return selected_name, selected_pipe, selected_metrics, X, y
 
 
 if __name__ == '__main__':
